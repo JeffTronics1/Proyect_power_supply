@@ -2,9 +2,20 @@
 
 <div align="center">
 
-<img src="../../Documentation/Diagrams/PCB_3D_Preview.png" alt="Vista 3D de la PCB - Fuente de Alimentación" width="90%" />
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="../../Documentation/Diagrams/PCB_2D_Layout.png" alt="Layout 2D de la PCB - Altium Designer" width="100%" />
+      <br><sub><b>Layout 2D Final — Capas y Planos de Potencia ($133.95 \times 86.97\text{ mm}$)</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="../../Documentation/Diagrams/PCB_3D_Preview.png" alt="Vista 3D de la PCB - Fuente de Alimentación" width="100%" />
+      <br><sub><b>Vista Previa 3D de la Placa</b></sub>
+    </td>
+  </tr>
+</table>
 
-<br><br>
+<br>
 
 ![Altium Designer](https://img.shields.io/badge/Altium%20Designer-Project%20Trunk-005596?style=for-the-badge&logo=altiumdesigner)
 ![Architecture](https://img.shields.io/badge/Arquitectura-Estrictamente%20Jerárquica-8a2be2?style=for-the-badge)
